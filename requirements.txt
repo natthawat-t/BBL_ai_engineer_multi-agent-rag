@@ -1,0 +1,8 @@
+# Runtime
+openai-agents==0.19.4      # agent framework (pulls in the openai client)
+pydantic-settings==2.12.0  # env-driven config (pulls in python-dotenv)
+rich==14.3.2               # CLI rendering
+
+# Development
+pytest==9.0.3
+pytest-asyncio==1.3.0

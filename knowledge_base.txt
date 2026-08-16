@@ -1,0 +1,99 @@
+# Siam Nova Digital Co., Ltd. — Employee Handbook & Customer Support Reference
+
+## 1. Company Overview
+
+Siam Nova Digital Co., Ltd. is a software consultancy headquartered in Bangkok, Thailand, with satellite offices in Chiang Mai and Singapore. Founded in 2014, the company employs roughly 320 people across three business units: Platform Engineering, Data & AI, and Managed Services. The fiscal year runs from 1 April to 31 March.
+
+The company operates under a hybrid working model. All policies in this handbook apply to full-time employees unless stated otherwise. Contractors and interns are covered by separate agreements administered by the People Operations team.
+
+## 2. International Travel Policy
+
+All international business travel requires written approval from the employee's direct manager and the relevant Business Unit Director before any booking is made. Approval requests must be submitted through the Travel Portal at least fourteen calendar days before departure. Requests submitted with less than fourteen days' notice require additional sign-off from the Chief Operating Officer and must include a written justification for the short notice.
+
+Flights must be booked in economy class for any journey with a total scheduled flight time under eight hours. Journeys of eight hours or more may be booked in premium economy. Business class is reserved for members of the Executive Committee and for employees travelling with a documented medical accommodation approved by People Operations. Employees may not use personal airline loyalty upgrades to change the approved cabin class at company expense.
+
+Hotel accommodation is capped at 4,500 THB per night for travel within Southeast Asia, 7,000 THB per night for Japan, South Korea, Australia, and the Middle East, and 9,000 THB per night for Europe and North America. Where a conference organiser has negotiated a room block above these caps, the caps may be exceeded with prior written approval from the Business Unit Director.
+
+The daily meal and incidentals per diem for international travel is 1,800 THB for Southeast Asia and 2,600 THB for all other destinations. Per diem is paid for each full day away from the home office and at fifty percent for departure and return days. Receipts are not required for per diem, but employees may not claim per diem for meals already covered by a conference fee or client hospitality.
+
+Every international traveller must be enrolled in the corporate travel insurance scheme before departure. Enrolment is automatic when the trip is booked through the Travel Portal, but employees who book outside the portal must email travel@siamnova.example at least three business days before departure. Travelling without active enrolment voids company liability coverage.
+
+Visa costs, mandatory vaccinations, airport transfers, and reasonable baggage fees are reimbursable. Travel to countries under a Level 3 or Level 4 advisory from the Thai Ministry of Foreign Affairs requires Executive Committee approval regardless of trip length or cost.
+
+## 3. Domestic Travel
+
+Domestic travel within Thailand requires manager approval only, submitted through the Travel Portal at least three business days in advance. Domestic air travel is economy class without exception.
+
+Rail travel is preferred over air travel for routes where scheduled rail time is under five hours. Hotel accommodation for domestic travel is capped at 2,800 THB per night. The domestic per diem is 900 THB per full day.
+
+Employees who use a personal vehicle for domestic business travel may claim a mileage allowance of 7 THB per kilometre, which covers fuel, tolls, and vehicle wear. Parking fees are reimbursed separately against receipts.
+
+## 4. Expense Reimbursement
+
+Expense claims must be submitted in the Finance Portal within thirty calendar days of the expense being incurred. Claims submitted after thirty days but within sixty days require Finance Manager approval and a written explanation. Claims older than sixty days are not reimbursable except in cases of extended medical leave.
+
+An itemised receipt is required for every individual expense of 500 THB or more. For expenses under 500 THB a written description in the claim is sufficient. Credit card statements alone are not accepted as receipts because they do not itemise the purchase.
+
+Approved claims are reimbursed in the payroll run following approval. Payroll is processed on the twenty-fifth of each month, and the claim cut-off for a given payroll run is the fifteenth of that month.
+
+The following are never reimbursable: alcohol not part of approved client entertainment, in-flight wifi on flights under three hours, personal entertainment such as films and minibar charges, traffic and parking fines, lost baggage not covered by insurance, and travel companion costs for family members.
+
+## 5. Annual Leave and Time Off
+
+Full-time employees accrue annual leave based on continuous service: twelve days per year for the first two years, sixteen days per year from the third year, and twenty days per year from the sixth year onward. Leave accrues monthly on a pro-rata basis and is credited on the last day of each month.
+
+Up to five unused annual leave days may be carried into the next fiscal year and must be used before 30 June or they are forfeited. Unused leave beyond five days is not paid out on resignation, though statutory minimum entitlements under Thai labour law are always honoured.
+
+Annual leave requests of three days or fewer require manager approval submitted at least five business days in advance. Requests longer than three days require fifteen business days' notice. Requests spanning a fiscal year boundary must be split into two separate requests.
+
+Sick leave is granted up to thirty days per year at full pay. A medical certificate is required for any sick leave of three consecutive days or more. Employees should notify their manager and the People Operations team before 10:00 on the first day of absence where possible.
+
+The company grants five days of paid compassionate leave for the death of a spouse, parent, child, or sibling, and two days for grandparents and parents-in-law. Maternity leave follows Thai labour law at ninety-eight days, of which the company pays full salary for the first forty-five days and statutory rates thereafter. Paternity leave is fifteen working days, which must be taken within six months of the birth.
+
+## 6. Remote and Hybrid Work
+
+Employees in engineering and data roles are expected in the office a minimum of two days per week. Client-facing roles in Managed Services are expected on site three days per week, which may include client premises. Wednesday is a company-wide anchor day when all staff attend their assigned office.
+
+Working remotely from outside Thailand for more than ten consecutive business days requires approval from both the Business Unit Director and People Operations, because it can create tax residency and work permit obligations. Approval is granted for a maximum of thirty days per fiscal year.
+
+The company provides a one-time home office allowance of 15,000 THB for new joiners, refreshed every three years. The allowance covers a desk, chair, monitor, and peripherals. It does not cover internet subscriptions, electricity, or furniture for shared household use.
+
+## 7. IT Security and Devices
+
+Every employee is issued a company-managed laptop. Company data may only be stored on company-managed devices. Storing client data on personal laptops, personal cloud accounts, or removable media is prohibited without an exception approved by the Chief Information Security Officer.
+
+Passwords must be at least fourteen characters and are managed through the company password manager. Multi-factor authentication is mandatory on all company accounts, and hardware security keys are required for anyone with production infrastructure access. Password rotation on a fixed schedule was discontinued in 2022 in favour of breach-triggered resets.
+
+Lost or stolen devices must be reported to the Security Operations team within two hours of discovery by calling the twenty-four hour hotline or using the Report Device page on the intranet. The device will be remotely wiped. Delayed reporting is treated as a security incident in its own right.
+
+Suspected phishing messages should be forwarded to phishing@siamnova.example and then deleted. Employees who report a phishing attempt are never penalised, including when they have already clicked a link, because early reporting materially reduces incident cost. Simulated phishing exercises run quarterly.
+
+Software installation on company laptops is restricted to the approved catalogue in the Self Service portal. Requests for software outside the catalogue go through a security review that typically takes five business days. Open source libraries used in client projects are governed by the separate Third Party Dependency Standard.
+
+## 8. Data Classification and Handling
+
+Company information falls into four classifications. Public information may be shared freely and includes marketing material and published case studies. Internal information is for employees and covers most day-to-day documentation. Confidential information includes client deliverables, contracts, and personnel records, and requires need-to-know access. Restricted information includes production credentials, client production data, and pre-announcement financial results, and requires named access approval from the data owner.
+
+Confidential and Restricted information must never be pasted into third-party AI tools, public code repositories, or personal messaging applications. The approved internal assistant is the only generative AI tool cleared for Confidential content, and it is not cleared for Restricted content.
+
+Client data must be deleted or returned within ninety days of project closure unless the contract specifies a different retention period. The project manager owns the closure checklist and confirms deletion in writing to the client.
+
+## 9. Customer Support Operations
+
+Standard support hours are Monday to Friday, 08:00 to 20:00 Indochina Time, excluding Thai public holidays. Customers on the Enterprise tier receive twenty-four by seven coverage including holidays.
+
+First response targets by severity are: Severity 1 for full production outage, thirty minutes; Severity 2 for major feature degradation, two business hours; Severity 3 for minor defects, one business day; Severity 4 for questions and enhancement requests, three business days. These targets apply from the moment a ticket is created in the support portal, not from an email or chat message sent to an individual engineer.
+
+Any Severity 1 ticket that remains unresolved after two hours is automatically escalated to the on-call Engineering Manager, and after four hours to the Head of Managed Services. Customers may also request escalation directly through their account manager at any point.
+
+Refunds are handled as service credits rather than cash. A monthly service credit of ten percent is issued when uptime falls below the 99.5 percent contractual commitment, rising to twenty-five percent below 99.0 percent. Credits are applied automatically on the next invoice and do not require the customer to file a claim.
+
+Customers should submit tickets through the support portal at support.siamnova.example. Telephone support is available to Enterprise customers only. Support requests received by direct email to an engineer are not tracked against response targets and are redirected to the portal.
+
+## 10. Onboarding
+
+New joiners complete a three-day orientation covering company structure, security training, and tooling setup. Security training must be completed before production access is granted, without exception.
+
+Every new joiner is assigned an onboarding buddy from their own team and a mentor from a different business unit. The probation period is 119 days, during which either party may end employment with seven days' notice. A formal probation review is held at day ninety.
+
+Payroll enrolment, provident fund election, and health insurance registration must be completed within the first ten business days. The provident fund offers employee contributions of three, five, or seven percent, matched by the company up to five percent. Elections may be changed once per fiscal year during the April window.

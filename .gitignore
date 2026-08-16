@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Editor / IDE tooling — not part of the deliverable
+.kiro/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+Thumbs.db
